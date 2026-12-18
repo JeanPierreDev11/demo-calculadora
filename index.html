@@ -4,14 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Calculadora fitness</title>
-  <meta name="claude:search" content="Calculadora fitness para móvil con dos pestañas: calorías y macros (perder grasa, recomposición, mantener o ganar masa) y 1RM estimado con zonas de carga. Estilo editorial deportivo, sobrio, con filetes finos, acento naranja y botón de modo claro u oscuro. Lead magnet para entrenador personal con botón para enviar el resultado por WhatsApp.">
   <meta name="description" content="Calcula tus calorías, macros y tu 1RM estimado en segundos.">
 
   <!-- OPEN GRAPH: edítalas A MANO. Los bots de Instagram/WhatsApp no ejecutan JavaScript,
        así que no leen COACH_CONFIG. og:image necesita una URL ABSOLUTA https://... (1200×630 recomendado). -->
   <meta property="og:title" content="Calculadora de calorías y fuerza · Alex Ríos">
   <meta property="og:description" content="Calcula tus calorías, macros y tu 1RM estimado en segundos.">
-  <meta property="og:image" content="https://tu-dominio.com/og-imagen.jpg">
+  <meta property="og:image" content="00">
   <meta property="og:type" content="website">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -556,7 +555,7 @@
       accentColor: "#C83E00",                                  // Color principal de marca (hex de 3 o 6 dígitos)
       bgColor: "",                                             // Opcional: si se rellena, debe coincidir con theme ("dark" o "light")
       allowThemeToggle: true,                                  // true: botón claro/oscuro en la cabecera. false: lo oculta y fuerza theme
-      whatsappNum: "34600000000",                              // Formato 34XXXXXXXXX sin + ni espacios
+      whatsappNum: "34677359791",                              // Formato 34XXXXXXXXX sin + ni espacios
       instagramUser: "alexrios.fit",                           // Sin @
       avisoPie: "Estimación orientativa con fines informativos. No sustituye valoración médica ni nutricional."
     };
@@ -999,6 +998,5 @@
     renderRm();
     renderKcal();
   </script>
-  <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
