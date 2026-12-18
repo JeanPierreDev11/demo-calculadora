@@ -20,27 +20,28 @@
 
   <style>
     /* Valores base (tema claro); applyTheme() los sobrescribe desde COACH_CONFIG */
-    :root {
-      --radius: 4px;
-      --bg: #FFFFFF;
-      --card: #FFFFFF;
-      --inset: #FFFFFF;
-      --line: #E5E5E2;
-      --line-strong: #C9C9C4;
-      --text: #111114;
-      --muted: #666662;
-      --accent: #C83E00;
-      --on-accent: #FFFFFF;
-      --accent-ink: #111114;
-      --ring: #C83E00;
-      --macro-p: #111114;
-      --macro-c: #73736F;
-      --macro-f: #C9C9C4;
-      --seg-bg: #F2F2EF;
-      --seg-on: #FFFFFF;
-      --danger: #D92D20;
-      color-scheme: light;
-    }
+   :root {
+  --radius: 4px;
+  --bg: #0E0E0E;
+  --card: #0E0E0E;
+  --inset: #0E0E0E;
+  --line: #262626;
+  --line-strong: #3D3D3D;
+  --text: #F5F5F5;
+  --muted: #9A9A9A;
+  --accent: #C83E00;
+  --on-accent: #FFFFFF;
+  --accent-ink: #F5F5F5;
+  --ring: #C83E00;
+  --macro-p: #F5F5F5;
+  --macro-c: #8A8A8A;
+  --macro-f: #4A4A4A;
+  --seg-bg: #1C1C1E;
+  --seg-on: #2C2C30;
+  --danger: #D92D20;
+  color-scheme: dark;
+}
+
 
     /* Tailwind CDN: .grid/.flex ganan a [hidden] y mostraban los paneles ocultos */
     [hidden] { display: none !important; }
@@ -551,7 +552,7 @@
       subtitulo: "Entrenamiento personal · Online",            // Línea corta bajo el nombre
       iniciales: "",                                           // Opcional (ej. "AR"). Si está vacío, se sacan del nombre
       avatarUrl: "",                                           // Opcional: URL https:// de la foto o logo del entrenador
-      theme: "light",                                          // "dark" | "light"
+      theme: "dark",                                          // "dark" | "light"
       accentColor: "#C83E00",                                  // Color principal de marca (hex de 3 o 6 dígitos)
       bgColor: "",                                             // Opcional: si se rellena, debe coincidir con theme ("dark" o "light")
       allowThemeToggle: true,                                  // true: botón claro/oscuro en la cabecera. false: lo oculta y fuerza theme
